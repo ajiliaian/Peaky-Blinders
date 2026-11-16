@@ -167,29 +167,125 @@
   }
 }
 @layer utilities {
+  .absolute {
+    position: absolute;
+  }
+  .relative {
+    position: relative;
+  }
+  .right-2 {
+    right: calc(var(--spacing) * 2);
+  }
+  .bottom-1 {
+    bottom: var(--spacing);
+  }
+  .bottom-1\.5 {
+    bottom: calc(var(--spacing) * 1.5);
+  }
+  .left-2 {
+    left: calc(var(--spacing) * 2);
+  }
+  .mx-20 {
+    margin-inline: calc(var(--spacing) * 20);
+  }
   .mx-auto {
     margin-inline: auto;
+  }
+  .my-8 {
+    margin-block: calc(var(--spacing) * 8);
+  }
+  .mt-10 {
+    margin-top: calc(var(--spacing) * 10);
+  }
+  .mr-10 {
+    margin-right: calc(var(--spacing) * 10);
+  }
+  .mr-20 {
+    margin-right: calc(var(--spacing) * 20);
+  }
+  .ml-10 {
+    margin-left: calc(var(--spacing) * 10);
+  }
+  .ml-20 {
+    margin-left: calc(var(--spacing) * 20);
+  }
+  .block {
+    display: block;
   }
   .flex {
     display: flex;
   }
+  .grid {
+    display: grid;
+  }
   .table {
     display: table;
-  }
-  .h-\[60\] {
-    height: 60;
   }
   .h-\[60vh\] {
     height: 60vh;
   }
+  .h-\[300px\] {
+    height: 300px;
+  }
+  .h-\[400px\] {
+    height: 400px;
+  }
+  .h-auto {
+    height: auto;
+  }
+  .max-h-40 {
+    max-height: calc(var(--spacing) * 40);
+  }
+  .max-h-100 {
+    max-height: calc(var(--spacing) * 100);
+  }
+  .w-1 {
+    width: var(--spacing);
+  }
+  .w-1\/4 {
+    width: calc(1 / 4 * 100%);
+  }
+  .w-2 {
+    width: calc(var(--spacing) * 2);
+  }
+  .w-2\/3 {
+    width: calc(2 / 3 * 100%);
+  }
+  .w-10 {
+    width: calc(var(--spacing) * 10);
+  }
+  .w-50 {
+    width: calc(var(--spacing) * 50);
+  }
+  .w-full {
+    width: 100%;
+  }
+  .max-w-50 {
+    max-width: calc(var(--spacing) * 50);
+  }
+  .max-w-70 {
+    max-width: calc(var(--spacing) * 70);
+  }
   .max-w-300 {
     max-width: calc(var(--spacing) * 300);
+  }
+  .flex-1 {
+    flex: 1;
+  }
+  .flex-4 {
+    flex: 4;
   }
   .border-collapse {
     border-collapse: collapse;
   }
+  .cursor-pointer {
+    cursor: pointer;
+  }
   .resize {
     resize: both;
+  }
+  .grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
   .flex-col {
     flex-direction: column;
@@ -197,11 +293,17 @@
   .items-center {
     align-items: center;
   }
+  .items-end {
+    align-items: flex-end;
+  }
   .justify-between {
     justify-content: space-between;
   }
   .justify-center {
     justify-content: center;
+  }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
   }
   .gap-4 {
     gap: calc(var(--spacing) * 4);
@@ -216,11 +318,11 @@
   .bg-\[\#1A1A1A\] {
     background-color: #1A1A1A;
   }
-  .bg-\[\#\] {
-    background-color: #;
+  .bg-\[rgb\(43\,62\,80\)\] {
+    background-color: rgb(43,62,80);
   }
-  .bg-\[url\'\'\] {
-    background-color: url'';
+  .bg-\[rgb\(129\,53\,72\)\] {
+    background-color: rgb(129,53,72);
   }
   .bg-black {
     background-color: var(--color-black);
@@ -231,11 +333,17 @@
   .bg-\[image\:linear-gradient\(180deg\,rgba\(0\,0\,0\,0\.76\)_0\%\,rgba\(0\,0\,0\,0\.55\)_57\%\,rgba\(0\,0\,0\,0\.77\)_100\%\)\,url\(\'https\:\/\/images\.podos\.io\/n6hkdja065yqiwy1oaaxgy6kkmxxpjz1eaylqi1pgpwg4ssl\.png\.webp\?w\=960\&h\=985\&v\=2\'\)\] {
     background-image: linear-gradient(180deg,rgba(0,0,0,0.76) 0%,rgba(0,0,0,0.55) 57%,rgba(0,0,0,0.77) 100%),url('https://images.podos.io/n6hkdja065yqiwy1oaaxgy6kkmxxpjz1eaylqi1pgpwg4ssl.png.webp?w=960&h=985&v=2');
   }
-  .bg-\[url\(\'\'\)\] {
-    background-image: url('');
+  .bg-\[url\(\'https\:\/\/images\.podos\.io\/bibdecx5qg7bxgkv6r8jszcivppjlflpjrvtiwtkbtygjrxa\.png\.webp\?w\=480\&h\=492\&v\=2\'\)\] {
+    background-image: url('https://images.podos.io/bibdecx5qg7bxgkv6r8jszcivppjlflpjrvtiwtkbtygjrxa.png.webp?w=480&h=492&v=2');
   }
-  .bg-\[url\(\'https\:\/\/images\.podos\.io\/n6hkdja065yqiwy1oaaxgy6kkmxxpjz1eaylqi1pgpwg4ssl\.png\.webp\?w\=960\&h\=985\&v\=2\'\)\] {
-    background-image: url('https://images.podos.io/n6hkdja065yqiwy1oaaxgy6kkmxxpjz1eaylqi1pgpwg4ssl.png.webp?w=960&h=985&v=2');
+  .bg-\[url\(\'https\:\/\/images\.podos\.io\/jh9zol3dug7jvj0mhdrxkq1ti8q4j8sq7jpbihrukhgkdw69\.png\.webp\?w\=480\&h\=492\&z\=1\.3\&fx\=0\.50524378523103\&fy\=0\.45880785240697\&v\=2\'\)\] {
+    background-image: url('https://images.podos.io/jh9zol3dug7jvj0mhdrxkq1ti8q4j8sq7jpbihrukhgkdw69.png.webp?w=480&h=492&z=1.3&fx=0.50524378523103&fy=0.45880785240697&v=2');
+  }
+  .bg-\[url\(\'https\:\/\/images\.podos\.io\/n6hkdja065yqiwy1oaaxgy6kkmxxpjz1eaylqi1pgpwg4ssl\.png\.webp\?w\=480\&h\=492\&v\=2\'\)\] {
+    background-image: url('https://images.podos.io/n6hkdja065yqiwy1oaaxgy6kkmxxpjz1eaylqi1pgpwg4ssl.png.webp?w=480&h=492&v=2');
+  }
+  .bg-\[url\(\'https\:\/\/images\.podos\.io\/smloxiv7u533rpofznitd9s1agl0qqxa3o2yxjvmqismsjtv\.png\.webp\?w\=480\&h\=492\&v\=2\'\)\] {
+    background-image: url('https://images.podos.io/smloxiv7u533rpofznitd9s1agl0qqxa3o2yxjvmqismsjtv.png.webp?w=480&h=492&v=2');
   }
   .bg-cover {
     background-size: cover;
@@ -246,11 +354,32 @@
   .bg-no-repeat {
     background-repeat: no-repeat;
   }
+  .px-1 {
+    padding-inline: var(--spacing);
+  }
   .px-3 {
     padding-inline: calc(var(--spacing) * 3);
   }
   .px-4 {
     padding-inline: calc(var(--spacing) * 4);
+  }
+  .px-5 {
+    padding-inline: calc(var(--spacing) * 5);
+  }
+  .px-8 {
+    padding-inline: calc(var(--spacing) * 8);
+  }
+  .px-10 {
+    padding-inline: calc(var(--spacing) * 10);
+  }
+  .px-15 {
+    padding-inline: calc(var(--spacing) * 15);
+  }
+  .px-18 {
+    padding-inline: calc(var(--spacing) * 18);
+  }
+  .px-20 {
+    padding-inline: calc(var(--spacing) * 20);
   }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
@@ -264,14 +393,26 @@
   .py-4\.5 {
     padding-block: calc(var(--spacing) * 4.5);
   }
+  .py-6 {
+    padding-block: calc(var(--spacing) * 6);
+  }
   .pt-3 {
     padding-top: calc(var(--spacing) * 3);
   }
   .pt-4 {
     padding-top: calc(var(--spacing) * 4);
   }
+  .pb-4 {
+    padding-bottom: calc(var(--spacing) * 4);
+  }
   .pb-5 {
     padding-bottom: calc(var(--spacing) * 5);
+  }
+  .text-center {
+    text-align: center;
+  }
+  .font-mono {
+    font-family: var(--font-mono);
   }
   .text-5xl {
     font-size: var(--text-5xl);
