@@ -192,15 +192,8 @@
               <i class="fa-solid fa-angle-right"></i>
             </button>
           </section>
-          <section id="carousel_second_part">
-            <div id="slider6" style="text-align: center; width: 12.5%;">
-            <div>
-              <img src="https://images.podos.io/zepfzp0b5vjnt0swstq1remh2jjmqgakrcdm6z0fy4nyyzmb.png.webp?w=480&h=492&v=2" alt="photo" />
-              <p><b>Solomons Bakery <br /> Oversized <br /> Sweatshirt</b></p>
-              <p style="color: rgb(37, 54, 70);"> 22$ </p>
-            </div>
-          </div>
-          <div id="slider7" style="text-align: center; width: 12.5%;">
+          <section id="carousel_second_part" class="hidden">
+            <div id="slider7" style="text-align: center; width: 12.5%;">
             <div>
               <img src="https://images.podos.io/zepfzp0b5vjnt0swstq1remh2jjmqgakrcdm6z0fy4nyyzmb.png.webp?w=480&h=492&v=2" alt="photo" />
               <p><b>Solomons Bakery <br /> Oversized <br /> Sweatshirt</b></p>
@@ -214,15 +207,22 @@
               <p style="color: rgb(37, 54, 70);"> 22$ </p>
             </div>
           </div>
+          <div id="slider9" style="text-align: center; width: 12.5%;">
+            <div>
+              <img src="https://images.podos.io/zepfzp0b5vjnt0swstq1remh2jjmqgakrcdm6z0fy4nyyzmb.png.webp?w=480&h=492&v=2" alt="photo" />
+              <p><b>Solomons Bakery <br /> Oversized <br /> Sweatshirt</b></p>
+              <p style="color: rgb(37, 54, 70);"> 22$ </p>
+            </div>
+          </div>
           <!--carousel second part starts here-->
           <section class="relative flex gap-4" style="display: flex;">
             <button
               onclick="change_slide()"
-              id="right"
+              id="left"
               style="
                 position: absolute;
                 top: 70%;
-                right: 8px;
+                left: 8px;
                 transform: translateY(-50%);
                 display: flex;
                 justify-content: center;
@@ -237,7 +237,7 @@
                 z-index: 10;
               "
             >
-              <i class="fa-solid fa-angle-right"></i>
+              <i class="fa-solid fa-angle-left"></i>
             </button>
           </section>
           </section>
