@@ -1,0 +1,31 @@
+<main class="grid min-h-[calc(100vh-120px)] w-full grid-cols-1 text-black lg:grid-cols-[minmax(0,2fr)_minmax(360px,0.95fr)]">
+  <section class="px-5 py-8 sm:px-8 lg:px-12">
+    <h1 class="mb-6 font-mono text-3xl font-bold">Bag</h1>
+    <div id="basket_items"></div>
+  </section>
+
+  <aside class="bg-[#f2f2f2] px-5 py-8 sm:px-8 lg:px-6 xl:px-8">
+    <h2 class="mb-8 font-mono text-3xl font-bold">Checkout</h2>
+
+    <p class="mb-4 font-mono text-lg font-bold">Add a coupon code</p>
+
+    <form class="mb-10 flex flex-col gap-3 sm:flex-row" onsubmit="event.preventDefault()">
+      <input
+        type="text"
+        placeholder="Gift card or coupon code"
+        class="h-14 min-w-0 flex-1 border border-gray-300 bg-white px-4 font-mono"
+      />
+      <button type="submit" class="h-14 border border-black px-6 font-mono font-bold">
+        Apply
+      </button>
+    </form>
+
+    <div class="flex justify-between gap-4 border-t border-gray-300 pt-5 font-mono text-xl font-bold">
+      <span>Subtotal</span>
+      <span id="subtotal">£0.00</span>
+    </div>
+  </aside>
+</main>
+
+
+<script type="module" src="./javascript/basket.js"></script>

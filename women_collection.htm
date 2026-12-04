@@ -1,0 +1,38 @@
+<header class="bg-black px-4 py-4 text-white">
+  <div class="mx-auto flex max-w-7xl items-center justify-between">
+    <h1 class="font-mono text-xl font-bold">Women's Collection</h1>
+
+    <button
+      id="header_search_icon"
+      type="button"
+      aria-label="Axtarışı aç"
+      class="cursor-pointer text-xl"
+    >
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+  </div>
+</header>
+
+<main class="mx-auto max-w-[1700px] px-4 py-8 font-mono text-black sm:px-8 lg:px-12">
+  <h1 class="mb-8 text-2xl font-bold sm:text-3xl">Women's Collection</h1>
+
+  <div class="mb-6 flex flex-col gap-4 sm:flex-row">
+    <input
+      id="search_input"
+      type="search"
+      placeholder="Məhsul axtar..."
+      class="w-full border border-gray-300 px-4 py-3 sm:max-w-md"
+    />
+
+    <select id="category_filter" class="border border-gray-300 px-4 py-3">
+      <option value="">Bütün kateqoriyalar</option>
+    </select>
+  </div>
+
+  <section
+    id="products_container"
+    class="grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4"
+  ></section>
+</main>
+
+<script type="module" src="./javascript/women.js"></script>
