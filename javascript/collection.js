@@ -6,11 +6,7 @@ const homeMain = document.getElementById("home_main");
 const collectionMain = document.getElementById("collection_main");
 const footer = document.getElementById("footer");
 const searchPage = document.getElementById("search_page");
-
-// ---------- Kolleksiya təyinatları ----------
 const womenRegex = /grace|polly|take over/i;
-
-// image: hero şəkli. Öz şəkillərinlə əvəz edə bilərsən.
 const HERO_DEFAULT =
   "https://images.podos.io/u3tmk3hhtnqcdgz8g0ckjju50cmwglv71gigigetpxs44vbo.png.webp?w=1920&h=768&v=2";
 
@@ -20,7 +16,6 @@ const collections = {
     heading: "Peaky Blinders Men's Clothing",
     intro:
       "Dress like a Shelby. Sharp graphics, heavyweight cotton and designs inspired by Tommy, Arthur and the Garrison regulars.",
-    long: "Step into the smoky streets of 1920s Birmingham with our range of Peaky Blinders menswear. From classic t-shirts to warm hoodies and sweatshirts, every piece is made to carry the attitude of Small Heath into your everyday wardrobe.",
     image: HERO_DEFAULT,
     test: (p) => !womenRegex.test(p.name) && p.category !== "Accessories",
   },
@@ -29,7 +24,6 @@ const collections = {
     heading: "Peaky Blinders Women's Clothing",
     intro:
       "Bring the grit and glamour of Small Heath to your wardrobe. Our women's collection features premium t-shirts inspired by Polly Gray and Grace Shelby.",
-    long: "Step into the smoky streets of 1920s Birmingham with our exclusive range of Peaky Blinders women's clothing. This collection is designed for fans who love the strength, style and swagger of the women who run Small Heath, in soft fabrics and a flattering fit.",
     image:
       "https://images.podos.io/pawws9nprrlzhvo14hsqb0vhyrej7vdqs67brzw75ysgylct.jpeg.webp?w=480&h=492&z=1.1&fx=0.49717031408255&fy=0.49028357138326&v=2",
     test: (p) => womenRegex.test(p.name),
@@ -38,7 +32,6 @@ const collections = {
     title: "T-Shirts",
     heading: "Peaky Blinders T-Shirts",
     intro: "Official Peaky Blinders t-shirts in classic and oversized fits.",
-    long: "From the Garrison to Shelby Company Ltd, our t-shirts bring the look of the series to every day. Soft organic cotton, bold prints and sizes for everyone.",
     image: HERO_DEFAULT,
     test: (p) => p.category === "T-shirts",
   },
@@ -46,7 +39,6 @@ const collections = {
     title: "Sweatshirts & Hoodies",
     heading: "Peaky Blinders Sweatshirts & Hoodies",
     intro: "Warm, heavyweight hoodies and sweatshirts straight from the Garrison Tailors.",
-    long: "Built for cold Birmingham nights. Our hoodies and sweatshirts feature the series' most iconic emblems, quotes and characters.",
     image: HERO_DEFAULT,
     test: (p) => p.category === "Hoodies & Sweatshirts",
   },
@@ -54,7 +46,6 @@ const collections = {
     title: "Oversized",
     heading: "Peaky Blinders Oversized Collection",
     intro: "A relaxed, boxy fit with the same Peaky Blinders attitude.",
-    long: "Our oversized collection is cut roomy through the body and shoulders for a modern streetwear look with a 1920s edge.",
     image: HERO_DEFAULT,
     test: (p) => /oversize/i.test(p.name),
   },
@@ -62,13 +53,11 @@ const collections = {
     title: "Accessories",
     heading: "Peaky Blinders Accessories",
     intro: "Tote bags, enamel mugs and more for the true fan.",
-    long: "Finish the look with official Peaky Blinders accessories, from everyday tote bags to enamel mugs worthy of the Garrison bar.",
     image: HERO_DEFAULT,
     test: (p) => p.category === "Accessories",
   },
 };
 
-// ---------- Köməkçi funksiyalar ----------
 const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -82,7 +71,6 @@ function sizeRank(size) {
   return 200;
 }
 
-// "Navy" və "Navy Blue" eyni rəng sayılsın
 function normColour(name) {
   return name === "Navy" ? "Navy Blue" : name;
 }
@@ -95,12 +83,10 @@ function getColours(p) {
   return p.variants.map((v) => normColour(v.color));
 }
 
-// ---------- State ----------
 let currentKey = null;
 let currentList = [];
 const filters = { type: "", size: "", colour: "", sort: "recommended" };
 
-// ---------- Render ----------
 function selectBox(label, name, options) {
   return `
     <label class="relative block">
@@ -136,14 +122,6 @@ function buildShell(collection, list) {
         <p class="max-w-[1100px] text-sm font-bold leading-7 sm:text-lg sm:leading-8">${esc(collection.intro)}</p>
       </div>
     </section>
-
-    <!-- Uzun təsvir (açılıb-bağlanan) -->
-    <div class="mt-3 flex items-center gap-2 px-1 text-base">
-      <p id="desc_text" class="min-w-0 flex-1 truncate">${esc(collection.long)}</p>
-      <button type="button" id="desc_toggle" aria-label="Toggle description" class="cursor-pointer">
-        <i id="desc_icon" class="fa-solid fa-caret-down transition-transform"></i>
-      </button>
-    </div>
 
     <!-- Filters -->
     <section class="mt-6 flex flex-col gap-5 lg:flex-row lg:items-center lg:gap-8">
@@ -228,8 +206,6 @@ function renderGrid() {
     })
     .join("");
 }
-
-// ---------- Naviqasiya ----------
 function showHome() {
   collectionMain.classList.add("hidden");
   homeMain.classList.remove("hidden");
@@ -254,12 +230,10 @@ function showCollection(key) {
   homeMain.classList.add("hidden");
   searchPage?.classList.add("hidden");
   collectionMain.classList.remove("hidden");
-  footer.classList.add("hidden"); // footer gizlənir
+  footer.classList.add("hidden"); 
   document.getElementById("mobile_menu")?.classList.add("hidden");
   window.scrollTo(0, 0);
 }
-
-// ---------- Səbət ----------
 function add(id) {
   const basket = JSON.parse(localStorage.getItem("basket") || "[]");
   const item = basket.find((b) => b.id === id);
@@ -276,19 +250,10 @@ function add(id) {
   document.querySelectorAll("#cart_count").forEach((el) => (el.textContent = count));
 }
 
-// ---------- Event-lər ----------
 collectionMain.addEventListener("click", (e) => {
   const addBtn = e.target.closest("button[data-id]");
   if (addBtn) {
     add(addBtn.dataset.id);
-    return;
-  }
-
-  if (e.target.closest("#desc_toggle")) {
-    const text = document.getElementById("desc_text");
-    const icon = document.getElementById("desc_icon");
-    text.classList.toggle("truncate");
-    icon.classList.toggle("rotate-180");
     return;
   }
 
@@ -313,3 +278,4 @@ document.querySelectorAll("[data-collection]").forEach((link) => {
 });
 
 document.getElementById("header_logo").addEventListener("click", showHome);
+
