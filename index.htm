@@ -17,404 +17,413 @@
   </head>
   <body>
     <header
-        id="header"
-        class="sticky top-0 z-[9999] w-full bg-black font-mono text-white"
+      id="header"
+      class="sticky top-0 z-[9999] w-full bg-black font-mono text-white"
+    >
+      <div
+        id="header_inner"
+        class="mx-auto flex w-full max-w-[1400px] items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8"
       >
-        <div
-          id="header_inner"
-          class="mx-auto flex w-full max-w-[1400px] items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8"
-        >
-          <img
-            id="header_logo"
-            class="h-10 w-[160px] shrink-0 object-contain sm:w-[200px]"
-            src="https://images.podos.io/5nzdqpkdb0lzmh5sh6q9rmrey7l5vynhg8w8vowasnkf0czh.png.webp?h=250&fit=contain&v=2"
-            alt="Peaky Blinders Official Store"
-          />
+        <img
+          id="header_logo"
+          class="h-10 w-[160px] shrink-0 cursor-pointer object-contain sm:w-[200px]"
+          src="https://images.podos.io/5nzdqpkdb0lzmh5sh6q9rmrey7l5vynhg8w8vowasnkf0czh.png.webp?h=250&fit=contain&v=2"
+          alt="Peaky Blinders Official Store"
+        />
 
-          <nav class="hidden flex-1 lg:block">
-            <ul class="flex items-center justify-center gap-3 text-xs xl:gap-5 xl:text-sm">
-              <li><a href="./women_collection.htm" class="whitespace-nowrap hover:opacity-70">MEN</a></li>
-              <li><a class="whitespace-nowrap hover:opacity-70" href="#">WOMEN</a></li>
-              <li><a class="whitespace-nowrap hover:opacity-70" href="#">T-SHIRTS</a></li>
-              <li><a class="whitespace-nowrap hover:opacity-70" href="#">SWEATSHIRTS &amp; HOODIES</a></li>
-              <li><a class="whitespace-nowrap hover:opacity-70" href="#">OVERSIZED</a></li>
-              <li><a class="whitespace-nowrap hover:opacity-70" href="#">ACCESSORIES</a></li>
-              <li><a class="whitespace-nowrap hover:opacity-70" href="#">GIFT GUIDE</a></li>
-            </ul>
-          </nav>
-
-          <div class="flex shrink-0 items-center gap-4 text-lg sm:gap-5">
-            <i id="header_change_icon" class="fa-solid fa-sterling-sign"></i>
-
-            <button
-              id="search_button"
-              type="button"
-              aria-label="Search"
-              class="cursor-pointer"
-            >
-              <i class="fa-solid fa-magnifying-glass"></i>
-            </button>
-
-            <a
-              href="./basket.htm"
-              aria-label="Səbət"
-              class="relative inline-flex items-center"
-            >
-              <i class="fa-solid fa-bag-shopping text-xl"></i>
-              <span
-                id="cart_count"
-                class="absolute -right-3 -top-3 flex h-5 min-w-5 items-center justify-center rounded-full bg-red-600 px-1 text-xs text-white"
-              >0</span>
-            </a>
-
-            <i class="fa-regular fa-heart hidden sm:block"></i>
-          </div>
-
-          <button
-            type="button"
-            aria-label="Open menu"
-            class="cursor-pointer text-2xl lg:hidden"
-            onclick="document.getElementById('mobile_menu').classList.toggle('hidden')"
-          >
-            <i class="fa-solid fa-bars"></i>
-          </button>
-
-        <nav id="mobile_menu" class="hidden border-t border-white/20 px-5 py-4 lg:hidden">
-          <ul class="flex flex-col gap-4 text-sm">
-            <li><a class="hover:opacity-70" href="#">MEN</a></li>
-            <li><a class="hover:opacity-70" href="#">WOMEN</a></li>
-            <li><a class="hover:opacity-70" href="#">T-SHIRTS</a></li>
-            <li><a class="hover:opacity-70" href="#">SWEATSHIRTS &amp; HOODIES</a></li>
-            <li><a class="hover:opacity-70" href="#">OVERSIZED</a></li>
-            <li><a class="hover:opacity-70" href="#">ACCESSORIES</a></li>
-            <li><a class="hover:opacity-70" href="#">GIFT GUIDE</a></li>
+        <nav class="hidden flex-1 lg:block">
+          <ul class="flex items-center justify-center gap-3 text-xs xl:gap-5 xl:text-sm">
+            <li><a href="#" data-collection="men" class="whitespace-nowrap hover:opacity-70">MEN</a></li>
+            <li><a href="#" data-collection="women" class="whitespace-nowrap hover:opacity-70">WOMEN</a></li>
+            <li><a href="#" data-collection="tshirts" class="whitespace-nowrap hover:opacity-70">T-SHIRTS</a></li>
+            <li><a href="#" data-collection="sweatshirts" class="whitespace-nowrap hover:opacity-70">SWEATSHIRTS &amp; HOODIES</a></li>
+            <li><a href="#" data-collection="oversized" class="whitespace-nowrap hover:opacity-70">OVERSIZED</a></li>
+            <li><a href="#" data-collection="accessories" class="whitespace-nowrap hover:opacity-70">ACCESSORIES</a></li>
+            <li><a class="whitespace-nowrap hover:opacity-70" href="#">GIFT GUIDE</a></li>
           </ul>
         </nav>
-      </header>
-      <section
-        id="search_page"
-        class="hidden min-h-[calc(100vh-120px)] bg-white px-4 py-6 text-black sm:px-8 lg:px-16"
-      >
-        <h1 class="mb-12 font-mono text-3xl font-bold">Search</h1>
-        <label class="flex h-[74px] items-center border border-gray-300 px-4">
-          <i class="fa-solid fa-magnifying-glass mr-4 text-xl text-gray-500"></i>
 
-          <input
-            id="search_input"
-            type="search"
-            class="h-full w-full font-mono text-lg outline-none"
-            placeholder="Search"
-          />
-        </label>
+        <div class="flex shrink-0 items-center gap-4 text-lg sm:gap-5">
+          <i id="header_change_icon" class="fa-solid fa-sterling-sign"></i>
 
-        <div
-          id="container"
-          class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4"
-        ></div>
-      </section>
-      <main>
-        <section
-          class="bg-[image:radial-gradient(circle,rgba(0,0,0,0.1)_0%,rgba(0,0,0,0.2)_51%,rgba(0,0,0,0.3)_100%),url('https://images.podos.io/u3tmk3hhtnqcdgz8g0ckjju50cmwglv71gigigetpxs44vbo.png.webp?w=1920&h=768&v=2')] bg-no-repeat bg-cover bg-center h-[80vh]"
+          <button
+            id="search_button"
+            type="button"
+            aria-label="Search"
+            class="cursor-pointer"
+          >
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+
+          <a
+            href="#"
+            data-view="basket"
+            aria-label="Səbət"
+            class="relative inline-flex items-center"
+          >
+            <i class="fa-solid fa-bag-shopping text-xl"></i>
+            <span
+              id="cart_count"
+              class="absolute -right-3 -top-3 flex h-5 min-w-5 items-center justify-center rounded-full bg-red-600 px-1 text-xs text-white"
+            >0</span>
+          </a>
+
+          <i class="fa-regular fa-heart hidden sm:block"></i>
+        </div>
+
+        <button
+          type="button"
+          aria-label="Open menu"
+          class="cursor-pointer text-2xl lg:hidden"
+          onclick="document.getElementById('mobile_menu').classList.toggle('hidden')"
         >
-          <div
-            class="flex justify-end items-center h-[60vh] bottom-10 flex-col font-sans text-white"
-          >
-            <h1 class="text-5xl font-bold shadow-2xl">Peaky Blinders Apparel</h1>
-            <p class="text-[20px] font-bold pt-3 pb-5">
-              Welcome to the Garrison Tailors, apparel inspired by the world of
-              Peaky Blinders.
-            </p>
-            <div>
-              <button
-                class="bg-white border text-black text-[15px] px-4 py-3 font-bold"
-              >
-                T-shirts
-              </button>
-              <button
-                class="bg-white border text-black text-[15px] px-4 py-3 font-bold"
-              >
-                Sweatshirts
-              </button>
-            </div>
-          </div>
-        </section>
-        <section class="pt-4">
-          <div
-            class="bg-[#1A1A1A] text-white py-2 flex justify-center items-center font-sans font-bold"
-          >
-            <h1>
-              <i class="fa-solid fa-bullhorn"></i> Free UK Shipping over £50 |
-              Global Shipping Available
-            </h1>
-          </div>
-        </section>
-        <section class="flex gap-4 mt-10 px-3 w-full text-center">
-          <div
-            class="flex items-end justify-center w-1/4 bg-[url('https://images.podos.io/n6hkdja065yqiwy1oaaxgy6kkmxxpjz1eaylqi1pgpwg4ssl.png.webp?w=480&h=492&v=2')] bg-cover pb-4 bg-center bg-no-repeat h-[300px] flex items-end"
-          >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <!-- header_inner burada bağlandı -->
+
+      <nav id="mobile_menu" class="hidden border-t border-white/20 px-5 py-4 lg:hidden">
+        <ul class="flex flex-col gap-4 text-sm">
+          <li><a class="hover:opacity-70" href="#" data-collection="men">MEN</a></li>
+          <li><a class="hover:opacity-70" href="#" data-collection="women">WOMEN</a></li>
+          <li><a class="hover:opacity-70" href="#" data-collection="tshirts">T-SHIRTS</a></li>
+          <li><a class="hover:opacity-70" href="#" data-collection="sweatshirts">SWEATSHIRTS &amp; HOODIES</a></li>
+          <li><a class="hover:opacity-70" href="#" data-collection="oversized">OVERSIZED</a></li>
+          <li><a class="hover:opacity-70" href="#" data-collection="accessories">ACCESSORIES</a></li>
+          <li><a class="hover:opacity-70" href="#">GIFT GUIDE</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section
+      id="search_page"
+      class="hidden min-h-[calc(100vh-120px)] bg-white px-4 py-6 text-black sm:px-8 lg:px-16"
+    >
+      <h1 class="mb-12 font-mono text-3xl font-bold">Search</h1>
+      <label class="flex h-[74px] items-center border border-gray-300 px-4">
+        <i class="fa-solid fa-magnifying-glass mr-4 text-xl text-gray-500"></i>
+
+        <input
+          id="search_input"
+          type="search"
+          class="h-full w-full font-mono text-lg outline-none"
+          placeholder="Search"
+        />
+      </label>
+
+      <div
+        id="container"
+        class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4"
+      ></div>
+    </section>
+
+    <!-- HOME MAIN -->
+    <main id="home_main">
+      <section
+        class="bg-[image:radial-gradient(circle,rgba(0,0,0,0.1)_0%,rgba(0,0,0,0.2)_51%,rgba(0,0,0,0.3)_100%),url('https://images.podos.io/u3tmk3hhtnqcdgz8g0ckjju50cmwglv71gigigetpxs44vbo.png.webp?w=1920&h=768&v=2')] bg-no-repeat bg-cover bg-center h-[80vh]"
+      >
+        <div
+          class="flex justify-end items-center h-[60vh] bottom-10 flex-col font-sans text-white"
+        >
+          <h1 class="text-5xl font-bold shadow-2xl">Peaky Blinders Apparel</h1>
+          <p class="text-[20px] font-bold pt-3 pb-5">
+            Welcome to the Garrison Tailors, apparel inspired by the world of
+            Peaky Blinders.
+          </p>
+          <div>
             <button
-              class="font-mono font-bold block w-2/3 cursor-pointer bg-[rgb(129,53,72)] text-white text-center py-2"
+              data-collection="tshirts"
+              class="bg-white border text-black text-[15px] px-4 py-3 font-bold"
             >
               T-shirts
             </button>
-          </div>
-          <div
-            class="flex items-end justify-center w-1/4 bg-[url('https://images.podos.io/smloxiv7u533rpofznitd9s1agl0qqxa3o2yxjvmqismsjtv.png.webp?w=480&h=492&v=2')] bg-cover pb-4 bg-center bg-no-repeat h-[300px] flex items-end"
-          >
             <button
-              class="font-mono font-bold block w-2/3 cursor-pointer bg-[rgb(129,53,72)] text-white text-center py-2"
+              data-collection="sweatshirts"
+              class="bg-white border text-black text-[15px] px-4 py-3 font-bold"
             >
-              Sweatshirt
+              Sweatshirts
             </button>
           </div>
-          <div
-            class="flex items-end justify-center w-1/4 bg-[url('https://images.podos.io/bibdecx5qg7bxgkv6r8jszcivppjlflpjrvtiwtkbtygjrxa.png.webp?w=480&h=492&v=2')] bg-cover pb-4 bg-center bg-no-repeat h-[300px] flex items-end"
-          >
-            <button
-              class="font-mono font-bold block w-2/3 cursor-pointer bg-[rgb(129,53,72)] text-white text-center py-2"
-            >
-              Accessories
-            </button>
-          </div>
-          <div
-            class="flex items-end justify-center w-1/4 bg-[url('https://images.podos.io/jh9zol3dug7jvj0mhdrxkq1ti8q4j8sq7jpbihrukhgkdw69.png.webp?w=480&h=492&z=1.3&fx=0.50524378523103&fy=0.45880785240697&v=2')] pb-4 bg-cover bg-center bg-no-repeat h-[300px] flex items-end"
-          >
-            <button
-              class="font-mono font-bold block w-2/3 cursor-pointer bg-[rgb(129,53,72)] text-white text-center py-2"
-            >
-              Gift Guide
-            </button>
-          </div>
-        </section>
-        <section class="flex justify-center text-center">
-          <button
-            class="font-mono font-bold bg-[rgb(43,62,80)] text-white px-20 py-3 my-15"
-          >
-            Shop Gift Guide
-          </button>
-        </section>
-        <section class="grid grid-cols-4 gap-4 mx-20">
-          <div class="mb-4">
-            <img
-              src="https://images.podos.io/bgt5jirhlxiivltvpjj7rvv9gaucvttduis4b3rfj7tqp6ar.jpeg.webp?w=480&h=720&v=2"
-              alt="f"
-            />
-            <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
-          </div>
-          <div class="mb-4">
-            <img
-              src="https://images.podos.io/qckxx5vr2xozldsilceocn16p5zyf9yr2dsejfpvc2tv7o61.jpeg.webp?w=480&h=720&v=2"
-              alt="f"
-            />
-            <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
-          </div>
-          <div class="mb-4">
-            <img
-              src="https://images.podos.io/mdg8mfvgdop2rn1to0zszlcgj8cqugfngzqxlkjx6jihsv6h.jpeg.webp?w=480&h=720&v=2"
-              alt="f"
-            />
-            <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
-          </div>
-          <div class="mb-4">
-            <img
-              src="https://images.podos.io/zxhwxucrjzlh0ttcjlsaitgfzdaqxv4zkwfgbnzselvh96zb.jpeg.webp?w=480&h=720&z=1.7&fx=0.47863433969086&fy=0.31223982222804&v=2"
-              alt="f"
-            />
-            <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
-          </div>
-          <div class="mb-4">
-            <img
-              src="https://images.podos.io/pb0g2simarultykhwfev0dth9nxslxmey9jamtnqep5efupb.jpeg.webp?w=480&h=720&v=2"
-              alt="f"
-            />
-            <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
-          </div>
-          <div class="mb-4">
-            <img
-              src="https://images.podos.io/jg9ldcpn12xd3qz6j4wadyl9lsmfqewrdwm1bskthkbbbikw.jpeg.webp?w=480&h=720&v=2"
-              alt="f"
-            />
-            <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
-          </div>
-          <div class="mb-4">
-            <img
-              src="https://images.podos.io/jiyzvbbgzqvktzbrbnub4tl4cclx5rrhduhl2vhpon7bpk7k.jpeg.webp?w=480&h=720&z=1.1&fx=0.53617599661422&fy=0.48658946351641&v=2"
-              alt="f"
-            />
-            <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
-          </div>
-          <div class="mb-4">
-            <img
-              src="https://images.podos.io/tqzw4jmoslxcoojyxt7z4bnnmgvfpheeksvg6ybzfcubisgs.png.webp?w=480&h=720&z=1.2&fx=0.5393439467809&fy=0.459862892059&v=2"
-              alt="f"
-            />
-            <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
-          </div>
-        </section>
-        <!--carousel starts here-->
-        <section id="carousel" class="relative">
-          <div id="slider_container" class="flex"></div>
-
-          <button
-            id="left"
-            class="hidden"
-            style="
-              position: absolute;
-              top: 35%;
-              left: 8px;
-              transform: translateY(-50%);
-              justify-content: center;
-              align-items: center;
-              width: 50px;
-              height: 50px;
-              border: 0;
-              border-radius: 50%;
-              background: white;
-              color: rgb(45, 42, 38);
-              box-shadow: 0 7px 29px rgba(100, 100, 111, 0.2);
-              z-index: 10;
-              cursor: pointer;
-            "
-          >
-            <i class="fa-solid fa-angle-left"></i>
-          </button>
-
-          <button
-            id="right"
-            style="
-              position: absolute;
-              top: 35%;
-              right: 8px;
-              transform: translateY(-50%);
-              display: flex;
-              justify-content: center;
-              align-items: center;
-              width: 50px;
-              height: 50px;
-              border: 0;
-              border-radius: 50%;
-              background: white;
-              color: rgb(45, 42, 38);
-              box-shadow: 0 7px 29px rgba(100, 100, 111, 0.2);
-              z-index: 10;
-              cursor: pointer;
-            "
-          >
-            <i class="fa-solid fa-angle-right"></i>
-          </button>
-        </section>
-        <section class="flex justify-center text-center">
-          <button
-            class="font-mono font-bold bg-[rgb(43,62,80)] text-white px-20 py-3 my-15"
-          >
-            Shop Best Sellers
-          </button>
-        </section>
-        <!--the blue part with pics from the series start from here-->
-        <section>
-          <section id="first_part">
-            <img src="" alt="" />
-            <img src="" alt="" />
-            <img src="" alt="" />
-            <img src="" alt="" />
-          </section>
-        </section>
-        <section class="w-full bg-[#253646] font-mono text-white">
-          <div class="flex">
-            <img class="max-w-1/4 h-auto" src="https://images.podos.io/lsopvwfqlzwz5vhvvfpkui2chjwl8wjwzpcyujhlfqu7jq8e.jpeg.webp?w=480&h=492&fx=0.57079646386142&v=2" alt="x" />
-            <img class="max-w-1/4 h-auto" src="https://images.podos.io/4gvgug6wxdzbmne0kla9cq6ngvpnvmwtcwmmw1qptufpmtt1.jpeg.webp?w=480&h=492&fx=0.56963137636399&v=2" alt="x" />
-            <img class="max-w-1/4 h-auto" src="https://images.podos.io/j44yoyuyk843lwwr6op9uyeq21mla9y8grn95z35s0gg2avx.jpeg.webp?w=480&h=492&v=2" alt="x" />
-            <img class="max-w-1/4 h-auto" src="https://images.podos.io/lgsc72oykkevifapy2lnnjrtwpl2ppkvlglwg1w5qsfrcw6l.jpeg.webp?w=480&h=492&fx=0.55985502817172&v=2" alt="x" />
-          </div>
-          <div class="mx-auto max-w-[1700px] px-6 py-12 sm:px-10 sm:py-16 lg:px-14 lg:py-20">
-            <h1 class="mb-8 text-xl font-bold sm:mb-10 sm:text-3xl">
-              By Order of the Peaky Blinders
-            </h1>
-
-            <p class="mb-8 text-base font-semibold leading-relaxed sm:text-lg lg:text-[15px] lg:leading-[1.65]">
-              Step into the world of <em>Peaky Blinders</em> with the official merchandise
-              range that celebrates the show’s unmistakable style, atmosphere, and
-              unforgettable characters. Our range captures the spirit of the series
-              through bold graphics, vintage-inspired details, and designs that pay
-              tribute to the iconic moments fans love. From t-shirts, sweatshirt, hoodies
-              and accessories, every piece is created to bring a touch of the show’s
-              character into everyday life.
-            </p>
-
-            <p class="text-base font-semibold leading-relaxed sm:text-lg lg:text-[15px] lg:leading-[1.65]">
-              Working closely with the creative team behind the iconic show, we ensure
-              that each item reflects the authenticity and attitude that made the series
-              a global phenomenon. Whether you’re drawn to the striking visuals,
-              memorable quotes, or distinctive personality of the cast, this is the
-              place to find high-quality goods designed for fans who want to carry a bit
-              of Birmingham’s grit and charm with them.
-            </p>
-          </div>
-
-          <img
-            class="block h-auto w-full"
-            src="https://images.podos.io/hvcaumtdcxggrswamicygj4t6ejnlyqs3npkxaz3dt23rdvs.jpeg.webp?w=1920&h=768&fy=0.58241641720416&v=2"
-            alt="Peaky Blinders collection"
-          />
-        </section>
-        <section class="w-full bg-white px-6 py-12 text-black font-mono sm:px-8 lg:px-16">
-          <h1 class="mb-8 text-center text-3xl font-bold sm:text-4xl">
-            The Best from the Garrison Tailors
+        </div>
+      </section>
+      <section class="pt-4">
+        <div
+          class="bg-[#1A1A1A] text-white py-2 flex justify-center items-center font-sans font-bold"
+        >
+          <h1>
+            <i class="fa-solid fa-bullhorn"></i> Free UK Shipping over £50 |
+            Global Shipping Available
           </h1>
-    
-          <div
-            id="garrison_container"
-            class="mx-auto grid max-w-[1680px] grid-cols-1 gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-4"
+        </div>
+      </section>
+      <section class="flex gap-4 mt-10 px-3 w-full text-center">
+        <div
+          class="flex items-end justify-center w-1/4 bg-[url('https://images.podos.io/n6hkdja065yqiwy1oaaxgy6kkmxxpjz1eaylqi1pgpwg4ssl.png.webp?w=480&h=492&v=2')] bg-cover pb-4 bg-center bg-no-repeat h-[300px] flex items-end"
+        >
+          <button
+            data-collection="tshirts"
+            class="font-mono font-bold block w-2/3 cursor-pointer bg-[rgb(129,53,72)] text-white text-center py-2"
           >
-            <div>
-              <img
-                class="aspect-square w-full object-cover"
-                src="https://images.podos.io/js9ykogwsaaitietjhpfl4vn1nce9e7hbgslb4pmp1hzvglv.jpeg.webp?w=480&h=492&z=1.2&fx=0.50570371119353&fy=0.50486174766689&v=2"
-                alt="Men's bestseller"
-              />
-              <p class="mt-2 text-base font-bold">Men's Bestsellers</p>
-            </div>
-    
-            <div>
-              <img
-                class="aspect-square w-full object-cover"
-                src="https://images.podos.io/pawws9nprrlzhvo14hsqb0vhyrej7vdqs67brzw75ysgylct.jpeg.webp?w=480&h=492&z=1.1&fx=0.49717031408255&fy=0.49028357138326&v=2"
-                alt="Women's bestseller"
-              />
-              <p class="mt-2 text-base font-bold">Women's Bestsellers</p>
-            </div>
-    
-            <div>
-              <img
-                class="aspect-square w-full object-cover"
-                src="https://images.podos.io/1gl0c2482eg7tfp0tvbz3yopeilwczcxifjqdyidxvd7emte.png.webp?w=480&h=492&v=2"
-                alt="Oversized collection"
-              />
-              <p class="mt-2 text-base font-bold">Oversized Collection</p>
-            </div>
-    
-            <div>
-              <img
-                class="aspect-square w-full object-cover"
-                src="https://images.podos.io/0ijp3bzibo51v7f4bnoix8jzsqjsnfauqnorfd1a53oukcd3.jpeg.webp?w=480&h=492"
-                alt="Shop gifts"
-              />
-              <p class="mt-2 text-base font-bold">Shop Gifts</p>
-            </div>
-          </div>
-    
-          <div class="mt-16 flex justify-center">
-            <button
-              type="button"
-              class="cursor-pointer bg-[#2b3e50] px-20 py-3 font-mono text-base font-bold text-white hover:bg-[#354d64]"
-            >
-              Shop All
-            </button>
-          </div>
+            T-shirts
+          </button>
+        </div>
+        <div
+          class="flex items-end justify-center w-1/4 bg-[url('https://images.podos.io/smloxiv7u533rpofznitd9s1agl0qqxa3o2yxjvmqismsjtv.png.webp?w=480&h=492&v=2')] bg-cover pb-4 bg-center bg-no-repeat h-[300px] flex items-end"
+        >
+          <button
+            data-collection="sweatshirts"
+            class="font-mono font-bold block w-2/3 cursor-pointer bg-[rgb(129,53,72)] text-white text-center py-2"
+          >
+            Sweatshirt
+          </button>
+        </div>
+        <div
+          class="flex items-end justify-center w-1/4 bg-[url('https://images.podos.io/bibdecx5qg7bxgkv6r8jszcivppjlflpjrvtiwtkbtygjrxa.png.webp?w=480&h=492&v=2')] bg-cover pb-4 bg-center bg-no-repeat h-[300px] flex items-end"
+        >
+          <button
+            data-collection="accessories"
+            class="font-mono font-bold block w-2/3 cursor-pointer bg-[rgb(129,53,72)] text-white text-center py-2"
+          >
+            Accessories
+          </button>
+        </div>
+        <div
+          class="flex items-end justify-center w-1/4 bg-[url('https://images.podos.io/jh9zol3dug7jvj0mhdrxkq1ti8q4j8sq7jpbihrukhgkdw69.png.webp?w=480&h=492&z=1.3&fx=0.50524378523103&fy=0.45880785240697&v=2')] pb-4 bg-cover bg-center bg-no-repeat h-[300px] flex items-end"
+        >
+          <button
+            class="font-mono font-bold block w-2/3 cursor-pointer bg-[rgb(129,53,72)] text-white text-center py-2"
+          >
+            Gift Guide
+          </button>
+        </div>
+      </section>
+      <section class="flex justify-center text-center">
+        <button
+          class="font-mono font-bold bg-[rgb(43,62,80)] text-white px-20 py-3 my-15"
+        >
+          Shop Gift Guide
+        </button>
+      </section>
+      <section class="grid grid-cols-4 gap-4 mx-20">
+        <div class="mb-4">
+          <img
+            src="https://images.podos.io/bgt5jirhlxiivltvpjj7rvv9gaucvttduis4b3rfj7tqp6ar.jpeg.webp?w=480&h=720&v=2"
+            alt="f"
+          />
+          <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
+        </div>
+        <div class="mb-4">
+          <img
+            src="https://images.podos.io/qckxx5vr2xozldsilceocn16p5zyf9yr2dsejfpvc2tv7o61.jpeg.webp?w=480&h=720&v=2"
+            alt="f"
+          />
+          <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
+        </div>
+        <div class="mb-4">
+          <img
+            src="https://images.podos.io/mdg8mfvgdop2rn1to0zszlcgj8cqugfngzqxlkjx6jihsv6h.jpeg.webp?w=480&h=720&v=2"
+            alt="f"
+          />
+          <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
+        </div>
+        <div class="mb-4">
+          <img
+            src="https://images.podos.io/zxhwxucrjzlh0ttcjlsaitgfzdaqxv4zkwfgbnzselvh96zb.jpeg.webp?w=480&h=720&z=1.7&fx=0.47863433969086&fy=0.31223982222804&v=2"
+            alt="f"
+          />
+          <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
+        </div>
+        <div class="mb-4">
+          <img
+            src="https://images.podos.io/pb0g2simarultykhwfev0dth9nxslxmey9jamtnqep5efupb.jpeg.webp?w=480&h=720&v=2"
+            alt="f"
+          />
+          <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
+        </div>
+        <div class="mb-4">
+          <img
+            src="https://images.podos.io/jg9ldcpn12xd3qz6j4wadyl9lsmfqewrdwm1bskthkbbbikw.jpeg.webp?w=480&h=720&v=2"
+            alt="f"
+          />
+          <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
+        </div>
+        <div class="mb-4">
+          <img
+            src="https://images.podos.io/jiyzvbbgzqvktzbrbnub4tl4cclx5rrhduhl2vhpon7bpk7k.jpeg.webp?w=480&h=720&z=1.1&fx=0.53617599661422&fy=0.48658946351641&v=2"
+            alt="f"
+          />
+          <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
+        </div>
+        <div class="mb-4">
+          <img
+            src="https://images.podos.io/tqzw4jmoslxcoojyxt7z4bnnmgvfpheeksvg6ybzfcubisgs.png.webp?w=480&h=720&z=1.2&fx=0.5393439467809&fy=0.459862892059&v=2"
+            alt="f"
+          />
+          <p class="font-semibold">Peaky Blinders Christmas Jumper</p>
+        </div>
+      </section>
+      <!--carousel starts here-->
+      <section id="carousel" class="relative">
+        <div id="slider_container" class="flex"></div>
+
+        <button
+          id="left"
+          class="hidden"
+          style="
+            position: absolute;
+            top: 35%;
+            left: 8px;
+            transform: translateY(-50%);
+            justify-content: center;
+            align-items: center;
+            width: 50px;
+            height: 50px;
+            border: 0;
+            border-radius: 50%;
+            background: white;
+            color: rgb(45, 42, 38);
+            box-shadow: 0 7px 29px rgba(100, 100, 111, 0.2);
+            z-index: 10;
+            cursor: pointer;
+          "
+        >
+          <i class="fa-solid fa-angle-left"></i>
+        </button>
+
+        <button
+          id="right"
+          style="
+            position: absolute;
+            top: 35%;
+            right: 8px;
+            transform: translateY(-50%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 50px;
+            height: 50px;
+            border: 0;
+            border-radius: 50%;
+            background: white;
+            color: rgb(45, 42, 38);
+            box-shadow: 0 7px 29px rgba(100, 100, 111, 0.2);
+            z-index: 10;
+            cursor: pointer;
+          "
+        >
+          <i class="fa-solid fa-angle-right"></i>
+        </button>
+      </section>
+      <section class="flex justify-center text-center">
+        <button
+          class="font-mono font-bold bg-[rgb(43,62,80)] text-white px-20 py-3 my-15"
+        >
+          Shop Best Sellers
+        </button>
+      </section>
+      <!--the blue part with pics from the series start from here-->
+      <section>
+        <section id="first_part">
+          <img src="" alt="" />
+          <img src="" alt="" />
+          <img src="" alt="" />
+          <img src="" alt="" />
         </section>
-      </main>
-    <footer class="w-full overflow-hidden">
-      <section class="w-full bg-[#702e3f] px-4 pb-8 text-center text-white sm:px-6">
+      </section>
+      <section class="w-full bg-[#253646] font-mono text-white">
+        <div class="flex">
+          <img class="max-w-1/4 h-auto" src="https://images.podos.io/lsopvwfqlzwz5vhvvfpkui2chjwl8wjwzpcyujhlfqu7jq8e.jpeg.webp?w=480&h=492&fx=0.57079646386142&v=2" alt="x" />
+          <img class="max-w-1/4 h-auto" src="https://images.podos.io/4gvgug6wxdzbmne0kla9cq6ngvpnvmwtcwmmw1qptufpmtt1.jpeg.webp?w=480&h=492&fx=0.56963137636399&v=2" alt="x" />
+          <img class="max-w-1/4 h-auto" src="https://images.podos.io/j44yoyuyk843lwwr6op9uyeq21mla9y8grn95z35s0gg2avx.jpeg.webp?w=480&h=492&v=2" alt="x" />
+          <img class="max-w-1/4 h-auto" src="https://images.podos.io/lgsc72oykkevifapy2lnnjrtwpl2ppkvlglwg1w5qsfrcw6l.jpeg.webp?w=480&h=492&fx=0.55985502817172&v=2" alt="x" />
+        </div>
+        <div class="mx-auto max-w-[1700px] px-6 py-12 sm:px-10 sm:py-16 lg:px-14 lg:py-20">
+          <h1 class="mb-8 text-xl font-bold sm:mb-10 sm:text-3xl">
+            By Order of the Peaky Blinders
+          </h1>
+
+          <p class="mb-8 text-base font-semibold leading-relaxed sm:text-lg lg:text-[15px] lg:leading-[1.65]">
+            Step into the world of <em>Peaky Blinders</em> with the official merchandise
+            range that celebrates the show’s unmistakable style, atmosphere, and
+            unforgettable characters. Our range captures the spirit of the series
+            through bold graphics, vintage-inspired details, and designs that pay
+            tribute to the iconic moments fans love. From t-shirts, sweatshirt, hoodies
+            and accessories, every piece is created to bring a touch of the show’s
+            character into everyday life.
+          </p>
+
+          <p class="text-base font-semibold leading-relaxed sm:text-lg lg:text-[15px] lg:leading-[1.65]">
+            Working closely with the creative team behind the iconic show, we ensure
+            that each item reflects the authenticity and attitude that made the series
+            a global phenomenon. Whether you’re drawn to the striking visuals,
+            memorable quotes, or distinctive personality of the cast, this is the
+            place to find high-quality goods designed for fans who want to carry a bit
+            of Birmingham’s grit and charm with them.
+          </p>
+        </div>
+
+        <img
+          class="block h-auto w-full"
+          src="https://images.podos.io/hvcaumtdcxggrswamicygj4t6ejnlyqs3npkxaz3dt23rdvs.jpeg.webp?w=1920&h=768&fy=0.58241641720416&v=2"
+          alt="Peaky Blinders collection"
+        />
+      </section>
+      <section class="w-full bg-white px-6 py-12 text-black font-mono sm:px-8 lg:px-16">
+        <h1 class="mb-8 text-center text-3xl font-bold sm:text-4xl">
+          The Best from the Garrison Tailors
+        </h1>
+
+        <div
+          id="garrison_container"
+          class="mx-auto grid max-w-[1680px] grid-cols-1 gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-4"
+        >
+          <div>
+            <img
+              class="aspect-square w-full object-cover"
+              src="https://images.podos.io/js9ykogwsaaitietjhpfl4vn1nce9e7hbgslb4pmp1hzvglv.jpeg.webp?w=480&h=492&z=1.2&fx=0.50570371119353&fy=0.50486174766689&v=2"
+              alt="Men's bestseller"
+            />
+            <p class="mt-2 text-base font-bold">Men's Bestsellers</p>
+          </div>
+
+          <div>
+            <img
+              class="aspect-square w-full object-cover"
+              src="https://images.podos.io/pawws9nprrlzhvo14hsqb0vhyrej7vdqs67brzw75ysgylct.jpeg.webp?w=480&h=492&z=1.1&fx=0.49717031408255&fy=0.49028357138326&v=2"
+              alt="Women's bestseller"
+            />
+            <p class="mt-2 text-base font-bold">Women's Bestsellers</p>
+          </div>
+
+          <div>
+            <img
+              class="aspect-square w-full object-cover"
+              src="https://images.podos.io/1gl0c2482eg7tfp0tvbz3yopeilwczcxifjqdyidxvd7emte.png.webp?w=480&h=492&v=2"
+              alt="Oversized collection"
+            />
+            <p class="mt-2 text-base font-bold">Oversized Collection</p>
+          </div>
+
+          <div>
+            <img
+              class="aspect-square w-full object-cover"
+              src="https://images.podos.io/0ijp3bzibo51v7f4bnoix8jzsqjsnfauqnorfd1a53oukcd3.jpeg.webp?w=480&h=492"
+              alt="Shop gifts"
+            />
+            <p class="mt-2 text-base font-bold">Shop Gifts</p>
+          </div>
+        </div>
+
+        <div class="mt-16 flex justify-center">
+          <button
+            type="button"
+            class="cursor-pointer bg-[#2b3e50] px-20 py-3 font-mono text-base font-bold text-white hover:bg-[#354d64]"
+          >
+            Shop All
+          </button>
+        </div>
+      </section>
+    <section class="w-full bg-[#702e3f] px-4 pb-8 text-center text-white sm:px-6">
         <h2 class="mb-8 pt-8 font-mono text-2xl font-bold sm:mb-10 sm:text-3xl">
           Shelby Quality Guaranteed
         </h2>
@@ -520,17 +529,29 @@
         alt="Peaky Blinders"
       />
 
+          </main>
+
+    <!-- COLLECTION MAIN (MEN / WOMEN / ... buraya JS ilə yüklənir) -->
+    <main id="collection_main" class="hidden px-4 py-8 font-mono text-black sm:px-8 lg:px-16">
+      <h1 id="collection_title" class="mb-8 text-3xl font-bold"></h1>
+      <div id="collection_grid" class="grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4"></div>
+    </main>
+
+    <!-- BASKET MAIN (səbət JS ilə buraya yüklənir) -->
+    <main id="basket_main" class="hidden"></main>
+
+    <footer id="footer" class="w-full overflow-hidden">
       <section class="w-full bg-black px-5 py-10 font-mono text-white sm:px-8 lg:px-16 xl:px-[117px]">
         <div class="mx-auto grid max-w-[1600px] grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_2fr_1fr]">
           <div>
             <h3 class="mb-5 text-xl font-bold">Menu</h3>
             <ul class="space-y-3 leading-8">
-              <li><a href="#">Men</a></li>
-              <li><a href="#">Women</a></li>
-              <li><a href="#">T-Shirts</a></li>
-              <li><a href="#">Sweatshirts &amp; Hoodies</a></li>
-              <li><a href="#">Oversized</a></li>
-              <li><a href="#">Accessories</a></li>
+              <li><a href="#" data-collection="men">Men</a></li>
+              <li><a href="#" data-collection="women">Women</a></li>
+              <li><a href="#" data-collection="tshirts">T-Shirts</a></li>
+              <li><a href="#" data-collection="sweatshirts">Sweatshirts &amp; Hoodies</a></li>
+              <li><a href="#" data-collection="oversized">Oversized</a></li>
+              <li><a href="#" data-collection="accessories">Accessories</a></li>
               <li><a href="#">Gift Guide</a></li>
             </ul>
           </div>
@@ -594,11 +615,13 @@
         <a href="https://peakyblinders.shop/help/?search=" class="hover:text-[rgb(180,180,180)]">Shipping</a>
       </section>
     </footer>
+
     <script src="javascript/change_currency.js"></script>
     <script src="javascript/footer.js"></script>
     <script src="javascript/main_page.js"></script>
     <script type="module" src="./javascript/search.js"></script>
     <script type="module" src="javascript/cards.js"></script> <!--burada import isleden zaman tipinin module oldugunu oyrendim ona gore islemirdi-->
+    <script type="module" src="./javascript/shop.js?v=2"></script>
     <script>
       const basket = JSON.parse(localStorage.getItem("basket") || "[]");
       const cartCount = document.getElementById("cart_count");

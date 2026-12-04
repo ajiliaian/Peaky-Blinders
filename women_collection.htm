@@ -1,38 +1,269 @@
-<header class="bg-black px-4 py-4 text-white">
-  <div class="mx-auto flex max-w-7xl items-center justify-between">
-    <h1 class="font-mono text-xl font-bold">Women's Collection</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <header
+        id="header"
+        class="sticky top-0 z-[9999] w-full bg-black font-mono text-white"
+      >
+        <div
+          id="header_inner"
+          class="mx-auto flex w-full max-w-[1400px] items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8"
+        >
+          <img
+            id="header_logo"
+            class="h-10 w-[160px] shrink-0 object-contain sm:w-[200px]"
+            src="https://images.podos.io/5nzdqpkdb0lzmh5sh6q9rmrey7l5vynhg8w8vowasnkf0czh.png.webp?h=250&fit=contain&v=2"
+            alt="Peaky Blinders Official Store"
+          />
 
-    <button
-      id="header_search_icon"
-      type="button"
-      aria-label="Axtarışı aç"
-      class="cursor-pointer text-xl"
-    >
-      <i class="fa-solid fa-magnifying-glass"></i>
-    </button>
+          <nav class="hidden flex-1 lg:block">
+            <ul class="flex items-center justify-center gap-3 text-xs xl:gap-5 xl:text-sm">
+                <li><a href="#" data-collection="men" class="whitespace-nowrap hover:opacity-70">MEN</a></li>
+                <li><a href="#" data-collection="women" class="whitespace-nowrap hover:opacity-70">WOMEN</a></li>
+                <li><a href="#" data-collection="tshirts" class="whitespace-nowrap hover:opacity-70">T-SHIRTS</a></li>
+                <li><a href="#" data-collection="sweatshirts" class="whitespace-nowrap hover:opacity-70">SWEATSHIRTS &amp; HOODIES</a></li>
+                <li><a href="#" data-collection="oversized" class="whitespace-nowrap hover:opacity-70">OVERSIZED</a></li>
+                <li><a href="#" data-collection="accessories" class="whitespace-nowrap hover:opacity-70">ACCESSORIES</a></li>
+                <li><a class="whitespace-nowrap hover:opacity-70" href="#">GIFT GUIDE</a></li>
+            </ul>
+          </nav>
+
+          <div class="flex shrink-0 items-center gap-4 text-lg sm:gap-5">
+            <i id="header_change_icon" class="fa-solid fa-sterling-sign"></i>
+
+            <button
+              id="search_button"
+              type="button"
+              aria-label="Search"
+              class="cursor-pointer"
+            >
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <a
+              href="./basket.htm"
+              aria-label="Səbət"
+              class="relative inline-flex items-center"
+            >
+              <i class="fa-solid fa-bag-shopping text-xl"></i>
+              <span
+                id="cart_count"
+                class="absolute -right-3 -top-3 flex h-5 min-w-5 items-center justify-center rounded-full bg-red-600 px-1 text-xs text-white"
+              >0</span>
+            </a>
+
+            <i class="fa-regular fa-heart hidden sm:block"></i>
+          </div>
+
+          <button
+            type="button"
+            aria-label="Open menu"
+            class="cursor-pointer text-2xl lg:hidden"
+            onclick="document.getElementById('mobile_menu').classList.toggle('hidden')"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+        <nav id="mobile_menu" class="hidden border-t border-white/20 px-5 py-4 lg:hidden">
+          <ul class="flex flex-col gap-4 text-sm">
+            <li><a class="hover:opacity-70" href="#">MEN</a></li>
+            <li><a class="hover:opacity-70" href="#">WOMEN</a></li>
+            <li><a class="hover:opacity-70" href="#">T-SHIRTS</a></li>
+            <li><a class="hover:opacity-70" href="#">SWEATSHIRTS &amp; HOODIES</a></li>
+            <li><a class="hover:opacity-70" href="#">OVERSIZED</a></li>
+            <li><a class="hover:opacity-70" href="#">ACCESSORIES</a></li>
+            <li><a class="hover:opacity-70" href="#">GIFT GUIDE</a></li>
+          </ul>
+        </nav>
+      </header>
+  <div id="cards_container_women">    
   </div>
-</header>
+  <footer class="w-full overflow-hidden">
+      <section class="w-full bg-[#702e3f] px-4 pb-8 text-center text-white sm:px-6">
+        <h2 class="mb-8 pt-8 font-mono text-2xl font-bold sm:mb-10 sm:text-3xl">
+          Shelby Quality Guaranteed
+        </h2>
 
-<main class="mx-auto max-w-[1700px] px-4 py-8 font-mono text-black sm:px-8 lg:px-12">
-  <h1 class="mb-8 text-2xl font-bold sm:text-3xl">Women's Collection</h1>
+        <div class="mx-auto grid max-w-6xl grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-4 sm:gap-6">
+          <div class="flex flex-col items-center">
+            <i class="fa-solid fa-seedling pb-2 text-3xl sm:text-4xl"></i>
+            <p class="font-mono text-sm font-bold sm:text-base">100% Organic Cotton</p>
+          </div>
 
-  <div class="mb-6 flex flex-col gap-4 sm:flex-row">
-    <input
-      id="search_input"
-      type="search"
-      placeholder="Məhsul axtar..."
-      class="w-full border border-gray-300 px-4 py-3 sm:max-w-md"
-    />
+          <div class="flex flex-col items-center">
+            <i class="fa-solid fa-earth-americas pb-2 text-3xl sm:text-4xl"></i>
+            <p class="font-mono text-sm font-bold sm:text-base">Worldwide Shipping</p>
+          </div>
 
-    <select id="category_filter" class="border border-gray-300 px-4 py-3">
-      <option value="">Bütün kateqoriyalar</option>
-    </select>
-  </div>
+          <div class="flex flex-col items-center">
+            <i class="fa-solid fa-recycle pb-2 text-3xl sm:text-4xl"></i>
+            <p class="font-mono text-sm font-bold sm:text-base">Hassle-Free Returns</p>
+          </div>
 
-  <section
-    id="products_container"
-    class="grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4"
-  ></section>
-</main>
+          <div class="flex flex-col items-center">
+            <i class="fa-solid fa-box-open pb-2 text-3xl sm:text-4xl"></i>
+            <p class="font-mono text-sm font-bold sm:text-base">Plastic Free Mailers</p>
+          </div>
+        </div>
+      </section>
 
+      <section class="w-full bg-[#050505] px-5 py-12 font-mono text-white sm:px-8 sm:py-16 lg:py-20">
+        <div class="mx-auto w-full max-w-[500px]">
+          <h2 class="mb-2 text-center text-[28px] font-bold leading-tight sm:text-[36px]">
+            Don't Miss Out
+          </h2>
+
+          <p class="mb-8 text-center text-[17px] leading-relaxed sm:mb-10 sm:text-[21px] sm:leading-[1.7]">
+            Stay up to date on our latest product launches, offers and store updates.
+            By order of the Peaky Blinders.
+          </p>
+
+          <form class="flex flex-col gap-7">
+            <label class="relative block">
+              <input
+                type="text"
+                name="firstName"
+                placeholder="First name"
+                required
+                class="h-[60px] w-full border border-white bg-transparent px-6 font-mono text-[15px] text-white placeholder:text-white focus:outline-none"
+              />
+              <span class="absolute -bottom-2 right-3 bg-[#050505] px-1 text-[12px] sm:text-[13px]">
+                This field is required
+              </span>
+            </label>
+
+            <label class="relative block">
+              <input
+                type="email"
+                name="email"
+                placeholder="Email"
+                required
+                class="h-[60px] w-full border border-white bg-transparent px-6 font-mono text-[15px] text-white placeholder:text-white focus:outline-none"
+              />
+              <span class="absolute -bottom-2 right-3 bg-[#050505] px-1 text-[12px] sm:text-[13px]">
+                This field is required
+              </span>
+            </label>
+
+            <button
+              type="submit"
+              class="cursor-pointer self-start bg-[#2b3e50] px-7 py-3 font-mono text-[15px] font-bold text-white"
+            >
+              Subscribe
+            </button>
+          </form>
+
+          <a href="#" class="mt-8 inline-block text-lg text-white sm:text-xl">
+            Privacy policy
+          </a>
+        </div>
+      </section>
+
+      <section class="w-full bg-black px-4 py-8 text-white">
+        <div class="mx-auto flex max-w-5xl items-center justify-evenly">
+          <a href="#" aria-label="Instagram" class="text-4xl text-white sm:text-5xl">
+            <i class="fa-brands fa-square-instagram"></i>
+          </a>
+          <a href="#" aria-label="Facebook" class="text-4xl text-white sm:text-5xl">
+            <i class="fa-brands fa-square-facebook"></i>
+          </a>
+          <a href="#" aria-label="YouTube" class="text-4xl text-white sm:text-5xl">
+            <i class="fa-brands fa-square-youtube"></i>
+          </a>
+        </div>
+
+        <p class="mx-auto mt-6 max-w-5xl px-2 text-center font-mono text-sm leading-relaxed sm:text-base lg:text-lg">
+          PEAKY BLINDERS © 2013 - 2026 Garrison Drama Limited.
+          Peaky Blinders is a registered trademark, used under licence
+          from Banijay Entertainment.
+        </p>
+      </section>
+
+      <img
+        class="block h-auto w-full"
+        src="https://images.podos.io/rxpvnaxniioramesplxb3ql6emrrbanpncpqnet5ivl8naoy.jpeg.webp?w=1920&h=768&v=2"
+        alt="Peaky Blinders"
+      />
+
+      <section class="w-full bg-black px-5 py-10 font-mono text-white sm:px-8 lg:px-16 xl:px-[117px]">
+        <div class="mx-auto grid max-w-[1600px] grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_2fr_1fr]">
+          <div>
+            <h3 class="mb-5 text-xl font-bold">Menu</h3>
+            <ul class="space-y-3 leading-8">
+              <li><a href="#">Men</a></li>
+              <li><a href="#">Women</a></li>
+              <li><a href="#">T-Shirts</a></li>
+              <li><a href="#">Sweatshirts &amp; Hoodies</a></li>
+              <li><a href="#">Oversized</a></li>
+              <li><a href="#">Accessories</a></li>
+              <li><a href="#">Gift Guide</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="mb-5 text-xl font-bold">Help</h3>
+            <ul class="space-y-3 leading-8">
+              <li><a href="#">Help Centre</a></li>
+              <li><a href="#">My Order</a></li>
+              <li><a href="#">Delivery</a></li>
+              <li><a href="#">Returns &amp; Exchanges</a></li>
+              <li><a href="#">Sizing</a></li>
+              <li><a href="#">Report Trademark Infringement</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Sale</a></li>
+            </ul>
+          </div>
+
+          <div class="max-w-[500px]">
+            <h3 class="mb-6 text-lg font-bold">Pay With Confidence</h3>
+            <p class="text-sm leading-7 sm:text-base">
+              Our products are made from sustainable materials and printed in a renewable energy powered factory.
+            </p>
+            <p class="mt-4 text-sm leading-7">
+              Our cart is protected by reCAPTCHA and the Google
+              <a href="#">Privacy Policy</a> and
+              <a href="#">Terms of Service</a> apply.
+            </p>
+
+            <div class="mt-6 flex flex-wrap gap-3">
+              <span class="flex h-[42px] w-[54px] items-center justify-center rounded-md bg-white text-sm font-extrabold italic text-blue-900">VISA</span>
+              <span class="flex h-[42px] w-[54px] items-center justify-center rounded-md bg-white">
+                <svg viewBox="0 0 36 24" class="h-6 w-9">
+                  <circle cx="13" cy="12" r="8" fill="none" stroke="#000" stroke-width="2" />
+                  <circle cx="23" cy="12" r="8" fill="none" stroke="#000" stroke-width="2" />
+                </svg>
+              </span>
+              <span class="flex h-[42px] w-[54px] items-center justify-center rounded-md bg-white text-sm font-black leading-none text-black">AM<br />EX</span>
+              <span class="flex h-[42px] w-[54px] items-center justify-center rounded-md bg-white text-sm font-bold italic text-blue-900">PayPal</span>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="mb-5 text-xl font-bold">Currency</h3>
+            <div class="flex flex-wrap gap-4 text-2xl">
+              <button onclick="change_currency(this)" class="currency-btn border-b-2 border-white pb-2">£</button>
+              <button onclick="change_currency(this)" class="currency-btn pb-2 hover:opacity-70">$</button>
+              <button onclick="change_currency(this)" class="currency-btn pb-2 hover:opacity-70">€</button>
+              <button onclick="change_currency(this)" class="currency-btn pb-2 hover:opacity-70">$<sub class="text-xs">C</sub></button>
+              <button onclick="change_currency(this)" class="currency-btn pb-2 hover:opacity-70">$<sub class="text-xs">A</sub></button>
+              <button onclick="change_currency(this)" class="currency-btn pb-2 hover:opacity-70">¥</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="flex flex-wrap justify-center gap-x-6 gap-y-2 bg-[rgb(71,73,72)] px-4 py-3 text-center text-sm text-white sm:text-base">
+        <a href="https://peakyblinders.shop/help/?search=" class="hover:text-[rgb(180,180,180)]">Contact</a>
+        <a href="https://peakyblinders.shop/terms-of-use/" class="hover:text-[rgb(180,180,180)]">Terms</a>
+        <a href="https://peakyblinders.shop/terms-of-use/?overlay-remill-return-popup=1" class="hover:text-[rgb(180,180,180)]">Remill</a>
+        <a href="https://peakyblinders.shop/help/?search=" class="hover:text-[rgb(180,180,180)]">Shipping</a>
+      </section>
+    </footer>
+</body>
 <script type="module" src="./javascript/women.js"></script>
+</html>
