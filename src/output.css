@@ -273,26 +273,14 @@
   .h-6 {
     height: calc(var(--spacing) * 6);
   }
-  .h-\[7px\] {
-    height: 7px;
-  }
   .h-\[42px\] {
     height: 42px;
-  }
-  .h-\[50px\] {
-    height: 50px;
   }
   .h-\[60px\] {
     height: 60px;
   }
   .h-\[60vh\] {
     height: 60vh;
-  }
-  .h-\[70px\] {
-    height: 70px;
-  }
-  .h-\[74px\] {
-    height: 74px;
   }
   .h-\[80vh\] {
     height: 80vh;
@@ -318,29 +306,14 @@
   .w-9 {
     width: calc(var(--spacing) * 9);
   }
-  .w-\[50\%\] {
-    width: 50%;
-  }
   .w-\[54px\] {
     width: 54px;
-  }
-  .w-\[88\%\] {
-    width: 88%;
-  }
-  .w-\[90\%\] {
-    width: 90%;
-  }
-  .w-\[100\%\] {
-    width: 100%;
   }
   .w-full {
     width: 100%;
   }
   .max-w-\[500px\] {
     max-width: 500px;
-  }
-  .max-w-\[720px\] {
-    max-width: 720px;
   }
   .max-w-full {
     max-width: 100%;
@@ -432,6 +405,9 @@
   }
   .bg-\[\#2b3e50\] {
     background-color: #2b3e50;
+  }
+  .bg-\[\#702e3f\] {
+    background-color: #702e3f;
   }
   .bg-\[\#050505\] {
     background-color: #050505;
@@ -532,6 +508,12 @@
   .pt-4 {
     padding-top: calc(var(--spacing) * 4);
   }
+  .pt-8 {
+    padding-top: calc(var(--spacing) * 8);
+  }
+  .pt-10 {
+    padding-top: calc(var(--spacing) * 10);
+  }
   .pb-2 {
     padding-bottom: calc(var(--spacing) * 2);
   }
@@ -540,6 +522,9 @@
   }
   .pb-5 {
     padding-bottom: calc(var(--spacing) * 5);
+  }
+  .pb-8 {
+    padding-bottom: calc(var(--spacing) * 8);
   }
   .text-center {
     text-align: center;
@@ -553,6 +538,10 @@
   .text-2xl {
     font-size: var(--text-2xl);
     line-height: var(--tw-leading, var(--text-2xl--line-height));
+  }
+  .text-3xl {
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
   }
   .text-4xl {
     font-size: var(--text-4xl);
@@ -590,9 +579,6 @@
   }
   .text-\[15px\] {
     font-size: 15px;
-  }
-  .text-\[18px\] {
-    font-size: 18px;
   }
   .text-\[20px\] {
     font-size: 20px;
@@ -681,9 +667,6 @@
     .hover\:cursor-pointer:hover {
       cursor: pointer;
     }
-    .hover\:bg-\[\#354d64\]:hover {
-      background-color: #354d64;
-    }
     .hover\:text-\[rgb\(118\,118\,118\)\]:hover {
       color: rgb(118,118,118);
     }
@@ -704,17 +687,6 @@
     }
     .max-sm\:py-12 {
       padding-block: calc(var(--spacing) * 12);
-    }
-    .max-sm\:py-16 {
-      padding-block: calc(var(--spacing) * 16);
-    }
-    .max-sm\:text-3xl {
-      font-size: var(--text-3xl);
-      line-height: var(--tw-leading, var(--text-3xl--line-height));
-    }
-    .max-sm\:text-lg {
-      font-size: var(--text-lg);
-      line-height: var(--tw-leading, var(--text-lg--line-height));
     }
     .max-sm\:text-\[17px\] {
       font-size: 17px;
