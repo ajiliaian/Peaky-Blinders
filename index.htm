@@ -16,12 +16,19 @@
     />
   </head>
   <body>
-    <header class="bg-black text-white courier">
+    <header
+      id="header"
+      class="bg-black text-white courier"
+      style="position: sticky; top: 0; left: 0; width: 100%; z-index: 9999"
+    >
       <div
-        class="px-3 py-4.5 flex justify-between items-center max-w-300 mx-auto"
+        id="header_inner"
+        class="px-3 py-4.5 flex justify-between items-center mx-auto"
+        style="width: 100%; max-width: 1200px; box-sizing: border-box; transition: padding 0.3s ease"
       >
         <img
-          style="width: 200px; height: 40px"
+          id="header_logo"
+          style="width: 200px; height: 40px; flex-shrink: 0; transition: all 0.3s ease"
           src="https://images.podos.io/5nzdqpkdb0lzmh5sh6q9rmrey7l5vynhg8w8vowasnkf0czh.png.webp?h=250&fit=contain&v=2"
           alt="logo"
         />
@@ -253,6 +260,7 @@
       </section>
     </main>
     <footer>
+    <img src="https://images.podos.io/rxpvnaxniioramesplxb3ql6emrrbanpncpqnet5ivl8naoy.jpeg.webp?w=1920&h=768&v=2" alt="boxer" />
      <section class="px-4 py-10 sm:px-8 lg:px-16 xl:px-[117px] bg-black text-white font-mono">
       <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_2fr_1fr]">
           <div>
@@ -344,6 +352,6 @@
     <script src="javascript/change_currency.js"></script>
     <script src="javascript/footer.js"></script>
     <script src="javascript/main_page.js"></script>
-    <script type="module" src="javascript/cards.js"></script> //burada import isleden zaman tipinin module oldugunu oyrendim ona gore islemirdi
+    <script type="module" src="javascript/cards.js"></script> <!--burada import isleden zaman tipinin module oldugunu oyrendim ona gore islemirdi-->
   </body>
 </html>
