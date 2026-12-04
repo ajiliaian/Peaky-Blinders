@@ -204,9 +204,6 @@
   .mt-4 {
     margin-top: calc(var(--spacing) * 4);
   }
-  .mt-5 {
-    margin-top: calc(var(--spacing) * 5);
-  }
   .mt-6 {
     margin-top: calc(var(--spacing) * 6);
   }
@@ -234,9 +231,6 @@
   .hidden {
     display: none;
   }
-  .table {
-    display: table;
-  }
   .h-6 {
     height: calc(var(--spacing) * 6);
   }
@@ -252,14 +246,8 @@
   .h-\[300px\] {
     height: 300px;
   }
-  .w-1 {
-    width: var(--spacing);
-  }
   .w-1\/4 {
     width: calc(1 / 4 * 100%);
-  }
-  .w-2 {
-    width: calc(var(--spacing) * 2);
   }
   .w-2\/3 {
     width: calc(2 / 3 * 100%);
@@ -279,20 +267,11 @@
   .max-w-\[500px\] {
     max-width: 500px;
   }
-  .max-w-\[520px\] {
-    max-width: 520px;
-  }
-  .border-collapse {
-    border-collapse: collapse;
-  }
   .transform {
     transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
   }
   .cursor-pointer {
     cursor: pointer;
-  }
-  .resize {
-    resize: both;
   }
   .grid-cols-1 {
     grid-template-columns: repeat(1, minmax(0, 1fr));
@@ -400,32 +379,17 @@
   .px-20 {
     padding-inline: calc(var(--spacing) * 20);
   }
-  .px-\[1px\] {
-    padding-inline: 1px;
-  }
-  .px-\[100px\] {
-    padding-inline: 100px;
-  }
-  .px-\[117px\] {
-    padding-inline: 117px;
-  }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
   }
   .py-3 {
     padding-block: calc(var(--spacing) * 3);
   }
-  .py-4 {
-    padding-block: calc(var(--spacing) * 4);
-  }
   .py-4\.5 {
     padding-block: calc(var(--spacing) * 4.5);
   }
   .py-10 {
     padding-block: calc(var(--spacing) * 10);
-  }
-  .py-12 {
-    padding-block: calc(var(--spacing) * 12);
   }
   .pt-3 {
     padding-top: calc(var(--spacing) * 3);
@@ -454,10 +418,6 @@
   .text-2xl {
     font-size: var(--text-2xl);
     line-height: var(--tw-leading, var(--text-2xl--line-height));
-  }
-  .text-3xl {
-    font-size: var(--text-3xl);
-    line-height: var(--tw-leading, var(--text-3xl--line-height));
   }
   .text-5xl {
     font-size: var(--text-5xl);
@@ -529,37 +489,19 @@
   .italic {
     font-style: italic;
   }
-  .underline {
-    text-decoration-line: underline;
-  }
   .shadow-2xl {
     --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
-  }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
   }
   @media (hover: hover) {
     .hover\:cursor-pointer:hover {
       cursor: pointer;
     }
-    .hover\:text-\[\#474948\]:hover {
-      color: #474948;
-    }
     .hover\:text-\[rgb\(118\,118\,118\)\]:hover {
       color: rgb(118,118,118);
     }
-    .hover\:underline:hover {
-      text-decoration-line: underline;
-    }
     .hover\:opacity-70:hover {
       opacity: 70%;
-    }
-  }
-  @media (width < 64rem) {
-    .max-lg\:px-8 {
-      padding-inline: calc(var(--spacing) * 8);
     }
   }
   @media (width >= 40rem) {
@@ -573,9 +515,6 @@
   @media (width >= 64rem) {
     .lg\:grid-cols-\[1fr_1fr_2fr_1fr\] {
       grid-template-columns: 1fr 1fr 2fr 1fr;
-    }
-    .lg\:grid-cols-\[285px_285px_570px_1fr\] {
-      grid-template-columns: 285px 285px 570px 1fr;
     }
     .lg\:px-16 {
       padding-inline: calc(var(--spacing) * 16);
@@ -691,11 +630,6 @@
   inherits: false;
   initial-value: 0 0 #0000;
 }
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
-}
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
@@ -722,7 +656,6 @@
       --tw-ring-offset-width: 0px;
       --tw-ring-offset-color: #fff;
       --tw-ring-offset-shadow: 0 0 #0000;
-      --tw-outline-style: solid;
     }
   }
 }
