@@ -116,8 +116,6 @@
         class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 sm:gap-6 lg:grid-cols-4"
       ></div>
     </section>
-
-    <!-- HOME MAIN -->
     <main id="home_main">
       <section
         class="bg-[image:radial-gradient(circle,rgba(0,0,0,0.1)_0%,rgba(0,0,0,0.2)_51%,rgba(0,0,0,0.3)_100%),url('https://images.podos.io/u3tmk3hhtnqcdgz8g0ckjju50cmwglv71gigigetpxs44vbo.png.webp?w=1920&h=768&v=2')] bg-no-repeat bg-cover bg-center h-[80vh]"
@@ -156,9 +154,9 @@
           </h1>
         </div>
       </section>
-      <section class="flex gap-4 mt-10 px-3 w-full text-center">
+      <section class="mt-10 flex w-full flex-col gap-4 px-3 text-center lg:flex-row">
         <div
-          class="flex items-end justify-center w-1/4 bg-[url('https://images.podos.io/n6hkdja065yqiwy1oaaxgy6kkmxxpjz1eaylqi1pgpwg4ssl.png.webp?w=480&h=492&v=2')] bg-cover pb-4 bg-center bg-no-repeat h-[300px] flex items-end"
+          class="flex items-end justify-center w-full bg-[url('https://images.podos.io/n6hkdja065yqiwy1oaaxgy6kkmxxpjz1eaylqi1pgpwg4ssl.png.webp?w=480&h=492&v=2')] bg-cover pb-4 bg-center bg-no-repeat h-[300px] flex items-end lg:w-1/4"
         >
           <button
             data-collection="tshirts"
@@ -168,7 +166,7 @@
           </button>
         </div>
         <div
-          class="flex items-end justify-center w-1/4 bg-[url('https://images.podos.io/smloxiv7u533rpofznitd9s1agl0qqxa3o2yxjvmqismsjtv.png.webp?w=480&h=492&v=2')] bg-cover pb-4 bg-center bg-no-repeat h-[300px] flex items-end"
+          class="flex items-end justify-center w-full bg-[url('https://images.podos.io/smloxiv7u533rpofznitd9s1agl0qqxa3o2yxjvmqismsjtv.png.webp?w=480&h=492&v=2')] bg-cover pb-4 bg-center bg-no-repeat h-[300px] flex items-end lg:w-1/4"
         >
           <button
             data-collection="sweatshirts"
@@ -178,7 +176,7 @@
           </button>
         </div>
         <div
-          class="flex items-end justify-center w-1/4 bg-[url('https://images.podos.io/bibdecx5qg7bxgkv6r8jszcivppjlflpjrvtiwtkbtygjrxa.png.webp?w=480&h=492&v=2')] bg-cover pb-4 bg-center bg-no-repeat h-[300px] flex items-end"
+          class="flex items-end justify-center w-full bg-[url('https://images.podos.io/bibdecx5qg7bxgkv6r8jszcivppjlflpjrvtiwtkbtygjrxa.png.webp?w=480&h=492&v=2')] bg-cover pb-4 bg-center bg-no-repeat h-[300px] flex items-end lg:w-1/4"
         >
           <button
             data-collection="accessories"
@@ -188,7 +186,7 @@
           </button>
         </div>
         <div
-          class="flex items-end justify-center w-1/4 bg-[url('https://images.podos.io/jh9zol3dug7jvj0mhdrxkq1ti8q4j8sq7jpbihrukhgkdw69.png.webp?w=480&h=492&z=1.3&fx=0.50524378523103&fy=0.45880785240697&v=2')] pb-4 bg-cover bg-center bg-no-repeat h-[300px] flex items-end"
+          class="flex items-end justify-center w-full bg-[url('https://images.podos.io/jh9zol3dug7jvj0mhdrxkq1ti8q4j8sq7jpbihrukhgkdw69.png.webp?w=480&h=492&z=1.3&fx=0.50524378523103&fy=0.45880785240697&v=2')] pb-4 bg-cover bg-center bg-no-repeat h-[300px] flex items-end lg:w-1/4"
         >
           <button
             class="font-mono font-bold block w-2/3 cursor-pointer bg-[rgb(129,53,72)] text-white text-center py-2"
@@ -204,8 +202,8 @@
           Shop Gift Guide
         </button>
       </section>
-      <section class="grid grid-cols-4 gap-4 mx-20">
-        <div class="mb-4">
+      <section class="mx-auto grid w-full max-w-[1400px] grid-cols-2 gap-3 px-3 sm:grid-cols-3 sm:gap-4 sm:px-6 lg:grid-cols-4 lg:px-8">
+          <div class="mb-4">
           <img
             src="https://images.podos.io/bgt5jirhlxiivltvpjj7rvv9gaucvttduis4b3rfj7tqp6ar.jpeg.webp?w=480&h=720&v=2"
             alt="f"
@@ -263,8 +261,8 @@
         </div>
       </section>
       <!--carousel starts here-->
-      <section id="carousel" class="relative">
-        <div id="slider_container" class="flex"></div>
+      <section id="carousel" class="relative overflow-hidden">
+        <div id="slider_container" class="flex gap-3 sm:gap-4"></div>
 
         <button
           id="left"
@@ -634,3 +632,4 @@
     </script>
   </body>
 </html>
+

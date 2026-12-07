@@ -393,13 +393,6 @@ function renderBasket() {
         </div>
 
         <button type="button" class="h-[72px] w-full cursor-pointer bg-[#253646] text-lg font-bold text-white">Pay by Card</button>
-
-        <h3 class="mb-6 mt-16 text-2xl font-bold">Quick help</h3>
-        <ul class="space-y-5 text-lg font-bold">
-          <li class="flex items-center gap-5"><i class="fa-regular fa-circle-info"></i> Easy returns &amp; exchanges</li>
-          <li class="flex items-center gap-5"><i class="fa-regular fa-circle-info"></i> Free UK shipping over £50</li>
-          <li class="flex items-center gap-5"><i class="fa-regular fa-circle-info"></i> Worldwide shipping available</li>
-        </ul>
       </aside>
     </div>`;
 
